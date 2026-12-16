@@ -1,16 +1,21 @@
-# React + Vite
+# PixelCodePro — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Plataforma web del cliente PixelCodePro, en producción en [pixelcodepro.com](https://pixelcodepro.com).
 
-Currently, two official plugins are available:
+## Funcionalidades
+- Registro, inicio de sesión y recuperación de contraseña con rutas protegidas
+- Perfil de usuario y panel de administración
+- Formularios protegidos con Google reCAPTCHA
+- Editor de correos integrado
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tecnologías
+React · Vite · React Router · Axios · Firebase Hosting · reCAPTCHA
 
-## Expanding the ESLint configuration
+## Ejecutar en local
+```bash
+npm install
+npm run dev
+```
+Crea un archivo `.env` con `VITE_API_URL` y `VITE_RECAPTCHA_KEY`.
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-
-
-Para captcha necesario: 
-npm install react-google-recaptcha
+Backend: [Pixel_Code_Back](https://github.com/Asa3lMunoz/Pixel_Code_Back)
